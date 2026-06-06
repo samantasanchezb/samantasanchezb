@@ -1,16 +1,22 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**samantasanchezb/samantasanchezb** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎀 holi, soy Samanta
 
-Here are some ideas to get you started:
+sistemas ⋆ language learner ⋆ croissant enthusiast
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+ ─────────── 
+
+💻 Systems Engineering student
+
+🌎 Learning languages
+
+🥐 Croissants make everything better
+
+☁️ Currently exploring tech & coding
+
+
+ ─────────── 
+
+obvis, las girls bonitas ingenian ୨୧
+
+</div>
