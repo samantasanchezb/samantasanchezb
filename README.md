@@ -8,7 +8,7 @@ sistemas ⋆ language learner ⋆ croissant enthusiast
 
 💻 Systems Engineering student
 
-🌎 Learning languages
+🌎 Learning 4+ languages
 
 🥐 Croissants make everything better
 
