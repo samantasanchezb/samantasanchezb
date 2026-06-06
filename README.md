@@ -1,6 +1,6 @@
 <div align="center">
 
-🎀 holi, soy Samanta
+holi, soy Samanta
 
 sistemas ⋆ language learner ⋆ croissant enthusiast
 
