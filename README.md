@@ -1,22 +1,8 @@
 <div align="center">
 
-holi, soy Samanta
+holiii, soy Samanta
 
-sistemas ⋆ language learner ⋆ croissant enthusiast
+sistemas ⋆ language learner 
 
- ─────────── 
-
-💻 Systems Engineering student
-
-🌎 Learning 4+ languages
-
-🥐 Croissants make everything better
-
-☁️ Currently exploring tech & coding
-
-
- ─────────── 
-
-obvis, las girls bonitas ingenian ୨୧
 
 </div>
